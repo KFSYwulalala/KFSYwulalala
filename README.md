@@ -198,9 +198,9 @@ Hi! I'm Kuilong Chen, an engineer and researcher working across the full **Hardw
       <img src="assets/award-embedded.svg" alt="Embedded Chip Competition 2024" width="100%" />
     </td>
     <td width="65%" valign="top">
-      <strong>全国大学生嵌入式芯片与系统设计竞赛（2024）· 全国一等奖</strong><br/>
-      <sub>队长 · FPGA 赛道 · Team Leader</sub>
-      <p>基于 Zynq 异构片上系统构建边缘实时工业检测平台，打通 FPGA 硬件加速、Linux DMA 驱动与边缘推理全链路。</p>
+      <strong>中国研究生电子设计竞赛（2026）· 全国二等奖</strong><br/>
+      <sub>队长 · 电子与嵌入式系统赛道 · Team Leader</sub>
+      <p>基于 TI F28P55x 的轴承故障诊断系统研究，打通 NPU 硬件神经网络、振动传感驱动、数据实时处理和模型推理全链路。</p>
       <details>
         <summary><sub>🔍 <b>展开作品详情</b> · Zynq SoC · AXI-DMA · INT8 Accel</sub></summary>
         <ul>
