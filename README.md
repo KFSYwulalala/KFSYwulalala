@@ -71,7 +71,7 @@ Hi! I'm Kuilong Chen, an engineer and researcher working across the full **Hardw
 </p>
 
 - **学位专业**：通信工程（工学学士）
-- **学业成绩**：GPA `3.41 / 4.00`（专业排名 `2 / 50`）
+- **学业成绩**：GPA `3.41 / 4.00`（专业排名 Rank `2 / 50`）
 - **核心课程**：电路与模拟电子技术 · 数字电路设计 · 信号与系统 · 数字信号处理 · 通信原理 · 电子通信技术
 
 ---
