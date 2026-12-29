@@ -3,7 +3,7 @@
 # 张明远 · Mingyuan Zhang
 
 **Electronic Engineering · Hardware & Circuits · Embedded/FPGA · Software · Algorithms**  
-*M.S. Student · School of Electronic and Information Engineering, Example University · Beijing, China*
+📍 Beijing, China &nbsp;|&nbsp; 📧 `your.email@example.edu`
 
 [![Email](https://img.shields.io/badge/Email-your.email%40example.edu-1d4ed8?style=flat-square&logo=gmail&logoColor=white)](mailto:your.email@example.edu)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/)
@@ -16,9 +16,9 @@
 
 ## 👤 个人简介 · About Me
 
-电子科学与技术硕士在读，本科毕业于电子信息工程专业（专业前 5%）。研究与工程路线贯通 **硬件电路 → 嵌入式与 FPGA 系统 → 底层软件驱动 → 信号处理与边缘智能算法**，致力于从电路级效率到算法级智能的全栈软硬件协同设计。
+Hi! 我是张明远，研究与工程路线贯通 **硬件电路 → 嵌入式与 FPGA 系统 → 底层软件驱动 → 信号处理与边缘智能算法**，致力于从电路级效率到算法级智能的全栈软硬件协同设计。
 
-I am an M.S. student in Electronic Science and Technology at **Example University**, advised by Prof. Hua Li. My work spans the full **Hardware → Circuits → Embedded/FPGA → Software → Algorithms** stack, focusing on analog/mixed-signal circuits, high-speed PCB & FPGA acceleration, embedded firmware, and real-time DSP / edge AI algorithms.
+Hi! I'm Mingyuan Zhang. My research and engineering work spans the full **Hardware → Circuits → Embedded/FPGA → Software → Algorithms** stack, focusing on analog/mixed-signal circuits, high-speed PCB & FPGA acceleration, embedded firmware, and real-time DSP / edge AI algorithms.
 
 > [!NOTE]
 > **申博与求职意向 · Ph.D. & R&D Opportunities**  
