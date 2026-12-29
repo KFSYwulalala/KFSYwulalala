@@ -42,7 +42,7 @@ Hi! I'm Kuilong Chen, an engineer and researcher working across the full **Hardw
 ## 🎓 教育背景 · Education
 
 <p align="right">
-  <img align="left" src="assets/logo-spbpu-bar.svg" height="60" alt="Peter the Great St.Petersburg Polytechnic University" />
+  <img align="left" src="assets/logo-spbpu-bar.svg" height="63" alt="Peter the Great St.Petersburg Polytechnic University" />
   <code>2026.09 – 2027.03</code><br clear="left"/>
   
 </p>
@@ -55,7 +55,7 @@ Hi! I'm Kuilong Chen, an engineer and researcher working across the full **Hardw
 
 <p align="right">
   <img align="left" src="assets/logo-xatu-bar.png" height="70" alt="西安工业大学 Xi'an Technological University" />
-  <code>2025.09 – 2028.06</code><br clear="left"/>
+  <code>2025.09 – 2028.06</code><br clear="left"/> （QS）
   
 </p>
 
