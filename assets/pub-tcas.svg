@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" width="420" height="220">
+  <rect width="420" height="220" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <!-- Corner Venue Badge -->
+  <rect x="0" y="14" width="142" height="26" rx="4" fill="#6b21a8"/>
+  <text x="12" y="31" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">IEEE TCAS-I 2026</text>
+  <!-- Architecture Diagram -->
+  <rect x="24" y="64" width="96" height="58" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="72" y="88" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#1e3a8a">Low-Noise</text>
+  <text x="72" y="104" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" fill="#3b82f6">Chopper AFE</text>
+
+  <line x1="120" y1="93" x2="152" y2="93" stroke="#64748b" stroke-width="1.8"/>
+  <polygon points="152,89 160,93 152,97" fill="#64748b"/>
+
+  <rect x="160" y="64" width="96" height="58" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="208" y="88" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#065f46">14.2-ENOB</text>
+  <text x="208" y="104" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" fill="#059669">SAR ADC</text>
+
+  <line x1="256" y1="93" x2="288" y2="93" stroke="#64748b" stroke-width="1.8"/>
+  <polygon points="288,89 296,93 288,97" fill="#64748b"/>
+
+  <rect x="296" y="64" width="100" height="58" rx="6" fill="#faf5ff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="346" y="88" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#4c1d95">On-Chip DSP</text>
+  <text x="346" y="104" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" fill="#7c3aed">Artifact Cancel</text>
+
+  <!-- Waveform preview -->
+  <rect x="24" y="142" width="372" height="56" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <path d="M40 170 Q65 148 90 170 T140 170 T190 170 T240 170 T290 170 T340 170 T380 170" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <path d="M40 170 Q65 156 90 170 T140 170 T190 170 T240 170 T290 170 T340 170 T380 170" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+  <text x="210" y="192" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" fill="#64748b">18.5 uW/ch · +24 dB Artifact Rejection (Replace with your paper figure)</text>
+</svg>
