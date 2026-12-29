@@ -174,6 +174,26 @@ Hi! I'm Kuilong Chen, an engineer and researcher working across the full **Hardw
 <table>
   <tr>
     <td width="35%" align="center" valign="middle">
+      <img src="assets/award-embedded.svg" alt="Embedded Chip Competition 2024" width="100%" />
+    </td>
+    <td width="65%" valign="top">
+      <strong>中国研究生电子设计竞赛（2026）· 全国二等奖</strong><br/>
+      <sub>队长 · 电子与嵌入式系统赛道 · Team Leader</sub>
+      <p>基于 TI F28P55x 的轴承故障诊断系统研究，打通 NPU 硬件神经网络、振动传感驱动、数据实时处理和模型推理全链路。</p>
+      <details>
+        <summary><sub>🔍 <b>展开作品详情</b> · Zynq SoC · AXI-DMA · INT8 Accel</sub></summary>
+        <ul>
+          <li><b>系统架构</b>：PS 端（ARM Cortex-A）运行 Embedded Linux 负责调度与通信，PL 端（FPGA）部署定制硬件加速核。</li>
+          <li><b>核心亮点</b>：使用 Verilog 实现流水线滤波与 INT8 特征提取核，通过 AXI-DMA 零拷贝传输，吞吐较纯 CPU 提升 <b>6.5×</b>。</li>
+        </ul>
+      </details>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="35%" align="center" valign="middle">
       <img src="assets/award-nuedc.svg" alt="NUEDC 2023" width="100%" />
     </td>
     <td width="65%" valign="top">
@@ -186,26 +206,6 @@ Hi! I'm Kuilong Chen, an engineer and researcher working across the full **Hardw
           <li><b>硬件电路</b>：4 层高速采集与驱动 PCB，包含低噪放大滤波前端、程控增益与隔离电源模块。</li>
           <li><b>软件与算法</b>：FPGA 实现高速 ADC 采样与 FFT 频谱提取，STM32 完成 PID 闭环控制与交互显示。</li>
           <li><b>实测指标</b>：测量精度误差 &lt; 0.3%，响应时间 &lt; 10 ms，全部基础与发挥指标满分通过。</li>
-        </ul>
-      </details>
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="35%" align="center" valign="middle">
-      <img src="assets/award-embedded.svg" alt="Embedded Chip Competition 2024" width="100%" />
-    </td>
-    <td width="65%" valign="top">
-      <strong>中国研究生电子设计竞赛（2026）· 全国二等奖</strong><br/>
-      <sub>队长 · 电子与嵌入式系统赛道 · Team Leader</sub>
-      <p>基于 TI F28P55x 的轴承故障诊断系统研究，打通 NPU 硬件神经网络、振动传感驱动、数据实时处理和模型推理全链路。</p>
-      <details>
-        <summary><sub>🔍 <b>展开作品详情</b> · Zynq SoC · AXI-DMA · INT8 Accel</sub></summary>
-        <ul>
-          <li><b>系统架构</b>：PS 端（ARM Cortex-A）运行 Embedded Linux 负责调度与通信，PL 端（FPGA）部署定制硬件加速核。</li>
-          <li><b>核心亮点</b>：使用 Verilog 实现流水线滤波与 INT8 特征提取核，通过 AXI-DMA 零拷贝传输，吞吐较纯 CPU 提升 <b>6.5×</b>。</li>
         </ul>
       </details>
     </td>
