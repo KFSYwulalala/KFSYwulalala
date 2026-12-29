@@ -1,22 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 210" width="420" height="210">
   <rect width="420" height="210" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
-  <rect x="0" y="14" width="154" height="24" rx="3" fill="#334155"/>
-  <text x="12" y="30" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#ffffff">NUEDC 2023 · 全国一等奖</text>
+  <rect x="0" y="14" width="164" height="26" rx="3" fill="#1e3a8a"/>
+  <text x="12" y="31" font-family="Inter, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#ffffff">NUEDC 2023 · 全国一等奖</text>
 
-  <rect x="28" y="56" width="364" height="102" rx="7" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
-  <rect x="52" y="78" width="76" height="58" rx="4" fill="#1e293b" stroke="#64748b" stroke-width="1.1"/>
-  <text x="90" y="111" text-anchor="middle" font-family="monospace" font-size="11" font-weight="600" fill="#f8fafc">STM32</text>
+  <rect x="24" y="64" width="104" height="72" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="76" y="92" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#0f172a">STM32</text>
+  <text x="76" y="110" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#64748b">PID Control</text>
+  <text x="76" y="126" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#2563eb">&lt; 10ms Resp.</text>
 
-  <line x1="128" y1="98" x2="168" y2="98" stroke="#60a5fa" stroke-width="1.6"/>
-  <line x1="128" y1="116" x2="168" y2="116" stroke="#60a5fa" stroke-width="1.6"/>
+  <line x1="128" y1="100" x2="152" y2="100" stroke="#94a3b8" stroke-width="1.6"/>
+  <polygon points="152,97 158,100 152,103" fill="#94a3b8"/>
 
-  <rect x="168" y="74" width="90" height="66" rx="4" fill="#1e3a8a" stroke="#60a5fa" stroke-width="1.2"/>
-  <text x="213" y="111" text-anchor="middle" font-family="monospace" font-size="11" font-weight="600" fill="#ffffff">FPGA / ADC</text>
+  <rect x="158" y="64" width="104" height="72" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="210" y="92" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#1e3a8a">FPGA / ADC</text>
+  <text x="210" y="110" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#3b82f6">High-Speed FFT</text>
+  <text x="210" y="126" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#1d4ed8">Err &lt; 0.3%</text>
 
-  <line x1="258" y1="107" x2="294" y2="107" stroke="#60a5fa" stroke-width="1.6"/>
+  <line x1="262" y1="100" x2="286" y2="100" stroke="#94a3b8" stroke-width="1.6"/>
+  <polygon points="286,97 292,100 286,103" fill="#94a3b8"/>
 
-  <rect x="294" y="80" width="74" height="54" rx="4" fill="#1e293b" stroke="#64748b" stroke-width="1.1"/>
-  <text x="331" y="111" text-anchor="middle" font-family="monospace" font-size="10" fill="#cbd5e1">AFE + PWR</text>
+  <rect x="292" y="64" width="104" height="72" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="344" y="92" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#0f172a">4-Layer PCB</text>
+  <text x="344" y="110" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#64748b">AFE + Iso PWR</text>
+  <text x="344" y="126" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#2563eb">Full Score</text>
 
-  <text x="210" y="184" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" fill="#64748b">4-Layer High-Speed Signal Measurement &amp; Closed-Loop Control Board</text>
+  <text x="210" y="178" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" fill="#64748b">High-Speed Signal Measurement &amp; Closed-Loop Control System</text>
 </svg>
