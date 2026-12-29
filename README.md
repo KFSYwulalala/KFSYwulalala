@@ -41,37 +41,33 @@ Hi! I'm Kuilong Chen, an engineer and researcher working across the full **Hardw
 
 ## 🎓 教育背景 · Education
 
-<!-- 如需替换成官方校徽图片：把 PNG/JPG 传到 assets/ 目录，再把下方 src="assets/logo-xxx.svg" 改成你的文件名即可 -->
+<p>
+  <img align="right" src="assets/date-spbpu.svg" height="42" alt="2026.09 – 2027.03" />
+  <img src="assets/logo-spbpu-bar.svg" height="42" alt="Peter the Great St.Petersburg Polytechnic University" />
+</p>
 
-<img align="left" src="assets/logo-spbpu.svg" alt="SPbPU" width="56" />
-<img align="right" src="https://img.shields.io/badge/-2026.09%20%E2%80%93%202027.03-1e293b?style=flat-square" alt="2026.09 – 2027.03" />
+- **学位专业**：检测技术与自动化装置（联合培养硕士生） &nbsp;|&nbsp; **指导教师**：Popov Stanislav Olegovich
+- **研究方向**：高速混合信号采集前端、FPGA 实时信号处理加速、嵌入式软件与轻量级边缘推理算法
 
-**Peter the Great St.Petersburg Polytechnic University**<br/>
-<sub>检测技术与自动化装置 · 联合培养硕士生</sub><br/>
-**指导教师**：Popov Stanislav Olegovich<br/>
-**研究方向**：高速混合信号采集前端、FPGA 实时信号处理加速、嵌入式软件与轻量级边缘推理算法
+<br/>
 
-<br clear="left"/>
+<p>
+  <img align="right" src="assets/date-xatu.svg" height="42" alt="2025.09 – 2028.06" />
+  <img src="assets/logo-xatu-bar.png" height="42" alt="西安工业大学 Xi'an Technological University" />
+</p>
 
-<img align="left" src="assets/logo-xatu.svg" alt="XATU" width="56" />
-<img align="right" src="https://img.shields.io/badge/-2025.09%20%E2%80%93%202028.06-1e293b?style=flat-square" alt="2025.09 – 2028.06" />
+- **学位专业**：检测技术与自动化装置（工学硕士） &nbsp;|&nbsp; **学业成绩**：GPA `3.4 / 4.00`（专业前 3%） &nbsp;|&nbsp; **指导教师**：宋晓华 副教授（电子信息工程学院）
+- **研究方向**：高速混合信号采集前端、FPGA 实时信号处理加速、嵌入式软件与轻量级边缘推理算法
 
-**西安工业大学 (Xi'an Technological University)**<br/>
-<sub>检测技术与自动化装置 · 工学硕士</sub><br/>
-**学业成绩**：GPA `3.4 / 4.00`（专业前 3%） &nbsp;|&nbsp; **指导教师**：宋晓华 副教授（电子信息工程学院）<br/>
-**研究方向**：高速混合信号采集前端、FPGA 实时信号处理加速、嵌入式软件与轻量级边缘推理算法
+<br/>
 
-<br clear="left"/>
+<p>
+  <img align="right" src="assets/date-xjtucc.svg" height="42" alt="2020.09 – 2024.06" />
+  <img src="assets/logo-xjtucc-bar.png" height="42" alt="西安交通大学城市学院 Xi'an Jiaotong University City College" />
+</p>
 
-<img align="left" src="assets/logo-xjtucc.svg" alt="XJTUCC" width="56" />
-<img align="right" src="https://img.shields.io/badge/-2020.09%20%E2%80%93%202024.06-1e293b?style=flat-square" alt="2020.09 – 2024.06" />
-
-**西安交通大学城市学院 (Xi'an Jiaotong University City College)**<br/>
-<sub>通信工程 · 工学学士</sub><br/>
-**学业成绩**：GPA `3.41 / 4.00`（专业排名 `2 / 50`）<br/>
-**核心课程**：电路与模拟电子技术 · 数字电路设计 · 信号与系统 · 数字信号处理 · 通信原理 · 电子通信技术
-
-<br clear="left"/>
+- **学位专业**：通信工程（工学学士） &nbsp;|&nbsp; **学业成绩**：GPA `3.41 / 4.00`（专业排名 `2 / 50`）
+- **核心课程**：电路与模拟电子技术 · 数字电路设计 · 信号与系统 · 数字信号处理 · 通信原理 · 电子通信技术
 
 ---
 
