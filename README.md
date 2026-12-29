@@ -41,9 +41,9 @@ Hi! I'm Kuilong Chen, an engineer and researcher working across the full **Hardw
 
 ## 🎓 教育背景 · Education
 
-<p>
-  <img align="right" src="assets/date-spbpu.svg" height="48" alt="2026.09 – 2027.03" />
-  <img src="assets/logo-spbpu-bar.svg" height="48" alt="Peter the Great St.Petersburg Polytechnic University" />
+<p align="right">
+  <img align="left" src="assets/logo-spbpu-bar.svg" height="46" alt="Peter the Great St.Petersburg Polytechnic University" />
+  <code>2026.09 – 2027.03</code><br clear="left"/>
 </p>
 
 - **学位专业**：检测技术与自动化装置（联合培养硕士生）
@@ -52,9 +52,9 @@ Hi! I'm Kuilong Chen, an engineer and researcher working across the full **Hardw
 
 <br/>
 
-<p>
-  <img align="right" src="assets/date-xatu.svg" height="48" alt="2025.09 – 2028.06" />
-  <img src="assets/logo-xatu-bar.png" height="48" alt="西安工业大学 Xi'an Technological University" />
+<p align="right">
+  <img align="left" src="assets/logo-xatu-bar.png" height="46" alt="西安工业大学 Xi'an Technological University" />
+  <code>2025.09 – 2028.06</code><br clear="left"/>
 </p>
 
 - **学位专业**：检测技术与自动化装置（工学硕士）
@@ -64,9 +64,9 @@ Hi! I'm Kuilong Chen, an engineer and researcher working across the full **Hardw
 
 <br/>
 
-<p>
-  <img align="right" src="assets/date-xjtucc.svg" height="48" alt="2020.09 – 2024.06" />
-  <img src="assets/logo-xjtucc-bar.png" height="48" alt="西安交通大学城市学院 Xi'an Jiaotong University City College" />
+<p align="right">
+  <img align="left" src="assets/logo-xjtucc-bar.png" height="46" alt="西安交通大学城市学院 Xi'an Jiaotong University City College" />
+  <code>2020.09 – 2024.06</code><br clear="left"/>
 </p>
 
 - **学位专业**：通信工程（工学学士）
