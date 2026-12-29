@@ -6,6 +6,13 @@
 
 📍 Xi'an, China &nbsp;·&nbsp; 📧 `kuifengchen5@gmail.com`
 
+<br/>
+
+[![Email](https://img.shields.io/badge/Email-kuifengchen5%40gmail.com-1d4ed8?style=flat-square&logo=gmail&logoColor=white)](mailto:kuifengchen5@gmail.com)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0007--3381--1538-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-3381-1538)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/)
+
 </div>
 
 ---
