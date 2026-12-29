@@ -38,7 +38,7 @@ Hi! I'm Kuilong Chen, an engineer and researcher working across the full **Hardw
 
 ## 🎓 教育背景 · Education
 
-### 西安工业大学大学 (Xi'an Technological University) · 电子科学与技术（工学硕士） &nbsp; `2024.09 – 2027.06`
+### 西安工业大学大学 (Xi'an Technological University) · 检测技术与自动化装置（工学硕士） &nbsp; `2024.09 – 2027.06`
 - **学业成绩**：GPA `3. / 4.00`（专业前 3%）
 - **指导教师**：李华 教授（智能电路与嵌入式系统实验室）
 - **研究方向**：高速混合信号采集前端、FPGA 实时信号处理加速、嵌入式软件与轻量级边缘推理算法
