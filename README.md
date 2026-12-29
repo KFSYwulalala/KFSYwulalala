@@ -67,7 +67,7 @@ Hi! I'm Kuilong Chen, an engineer and researcher working across the full **Hardw
 <br/>
 
 <p align="right">
-  <img align="left" src="assets/logo-xjtucc-bar.png" height="46" alt="西安交通大学城市学院 Xi'an Jiaotong University City College" />
+  <img align="left" src="assets/logo-xjtucc-bar.png" height="55" alt="西安交通大学城市学院 Xi'an Jiaotong University City College" />
   <code>2020.09 – 2024.06</code><br clear="left"/>
   
 </p>
