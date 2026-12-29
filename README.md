@@ -32,7 +32,7 @@ Hi! I'm Kuilong Chen, an engineer and researcher working across the full **Hardw
 
 ## 📢 最新动态 · News
 
-- **`2026.11`** · 荣获 2065 年度**研究生国家奖学金**（Top 2%）。
+- **`2026.11`** · 荣获 2026 年度**研究生国家奖学金**（Top 2%）。
 
 ---
 
@@ -111,6 +111,7 @@ Hi! I'm Kuilong Chen, an engineer and researcher working across the full **Hardw
 ## 📚 发表的论文 · Publications
 
 <table>
+  <!-- <tr>——</tr>表示一条 -->
   <tr>
     <td width="38%" align="center" valign="middle">
       <img src="assets/pub-tcas.svg" alt="IEEE TCAS-I 2026" width="100%" />
