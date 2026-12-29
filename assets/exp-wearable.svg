@@ -1,29 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" width="420" height="220">
-  <rect width="420" height="220" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
-  <!-- Top-left Role Badge -->
-  <rect x="0" y="14" width="174" height="26" rx="4" fill="#0f766e"/>
-  <text x="12" y="31" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">Lab Research · 2024–Now</text>
-  <!-- System Block -->
-  <rect x="26" y="64" width="112" height="72" rx="7" fill="#ffffff" stroke="#0d9488" stroke-width="1.5"/>
-  <text x="82" y="92" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#115e59">Wearable AFE</text>
-  <text x="82" y="109" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" fill="#0f766e">Chopper + ADC</text>
-  <text x="82" y="124" text-anchor="middle" font-family="monospace" font-size="9" fill="#14b8a6">18.5 uW / ch</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 210" width="420" height="210">
+  <rect width="420" height="210" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+  <rect x="0" y="14" width="166" height="24" rx="3" fill="#0f172a"/>
+  <text x="12" y="30" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#f8fafc">Lab Research · 2024–Now</text>
 
-  <line x1="138" y1="100" x2="162" y2="100" stroke="#64748b" stroke-width="1.8"/>
-  <polygon points="162,96 170,100 162,104" fill="#64748b"/>
+  <rect x="24" y="64" width="104" height="68" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="76" y="90" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#0f172a">Wearable AFE</text>
+  <text x="76" y="107" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" fill="#64748b">Chopper + ADC</text>
+  <text x="76" y="122" text-anchor="middle" font-family="monospace" font-size="9" fill="#2563eb">18.5 uW/ch</text>
 
-  <rect x="170" y="64" width="114" height="72" rx="7" fill="#f0fdfa" stroke="#14b8a6" stroke-width="1.5"/>
-  <text x="227" y="92" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#134e4a">STM32H7</text>
-  <text x="227" y="109" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" fill="#0f766e">FreeRTOS Sync</text>
-  <text x="227" y="124" text-anchor="middle" font-family="monospace" font-size="9" fill="#0d9488">BLE / CAN</text>
+  <line x1="128" y1="98" x2="152" y2="98" stroke="#94a3b8" stroke-width="1.5"/>
+  <polygon points="152,95 158,98 152,101" fill="#94a3b8"/>
 
-  <line x1="284" y1="100" x2="306" y2="100" stroke="#64748b" stroke-width="1.8"/>
-  <polygon points="306,96 314,100 306,104" fill="#64748b"/>
+  <rect x="158" y="64" width="104" height="68" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="210" y="90" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#1e3a8a">STM32H7</text>
+  <text x="210" y="107" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" fill="#3b82f6">FreeRTOS Sync</text>
+  <text x="210" y="122" text-anchor="middle" font-family="monospace" font-size="9" fill="#1d4ed8">BLE / CAN</text>
 
-  <rect x="314" y="64" width="82" height="72" rx="7" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
-  <text x="355" y="96" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#334155">Edge DSP</text>
-  <text x="355" y="114" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" fill="#64748b">Denoising</text>
+  <line x1="262" y1="98" x2="286" y2="98" stroke="#94a3b8" stroke-width="1.5"/>
+  <polygon points="286,95 292,98 286,101" fill="#94a3b8"/>
 
-  <text x="210" y="182" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#334155">Low-Power Mixed-Signal Wearable Sensing Prototype</text>
-  <text x="210" y="200" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" fill="#64748b">Lab Prototype / Non-Public Repo Example (Replace with your photo)</text>
+  <rect x="292" y="64" width="104" height="68" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="344" y="90" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#0f172a">Edge DSP</text>
+  <text x="344" y="107" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" fill="#64748b">Denoising</text>
+  <text x="344" y="122" text-anchor="middle" font-family="monospace" font-size="9" fill="#2563eb">+24 dB SNR</text>
+
+  <text x="210" y="176" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#64748b">Low-Power Mixed-Signal Wearable Sensing Prototype</text>
 </svg>
