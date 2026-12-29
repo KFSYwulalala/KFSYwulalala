@@ -1,6 +1,6 @@
 <div align="center">
 
-# 张明远 · Mingyuan Zhang
+# 陈奎龙 · Kuilong Chen
 
 **Hardware & Circuits · Embedded / FPGA Systems · Real-Time Software · DSP & Edge Algorithms**  
 📍 Beijing, China &nbsp;·&nbsp; 📧 `your.email@example.edu`
@@ -16,9 +16,9 @@
 
 ## 👋 个人简介 · About Me
 
-Hi! 我是张明远，一名专注于**软硬件协同与电子系统全栈研发**的技术研究者与工程师。我的工作贯通 **硬件电路 → 嵌入式与 FPGA 架构 → 底层驱动软件 → 实时信号处理与边缘智能算法**，注重从物理层信噪比、电源/信号完整性到片上算力与算法延迟的端到端系统优化。
+Hi! 我是陈奎龙，一名专注于**软硬件协同与电子系统全栈研发**的技术研究者与工程师。我的工作贯通 **硬件电路 → 嵌入式与 FPGA 架构 → 底层驱动软件 → 实时信号处理与边缘智能算法**，注重从物理层信噪比、电源/信号完整性到片上算力与算法延迟的端到端系统优化。
 
-Hi! I'm Mingyuan Zhang, an engineer and researcher working across the full **Hardware → Circuits → Embedded/FPGA → Low-Level Software → DSP & Edge AI** stack, bridging circuit-level efficiency with real-time algorithmic performance on resource-constrained systems.
+Hi! I'm Kuilong Chen, an engineer and researcher working across the full **Hardware → Circuits → Embedded/FPGA → Low-Level Software → DSP & Edge AI** stack, bridging circuit-level efficiency with real-time algorithmic performance on resource-constrained systems.
 
 - ⚡ **硬件与电路**：低噪声模拟/混合信号前端（AFE）、多层高速 PCB Layout、SI/PI 仿真与示波器/频谱仪硬件 Bring-Up
 - 🧩 **FPGA 与嵌入式**：Verilog / Vitis HLS 硬件加速、Zynq 异构片上系统、STM32 / ARM Cortex-M/A、FreeRTOS 与 Embedded Linux 驱动
@@ -42,14 +42,13 @@ Hi! I'm Mingyuan Zhang, an engineer and researcher working across the full **Har
 ## 🎓 教育背景 · Education
 
 ### 某某大学 · 电子科学与技术（工学硕士） &nbsp; `2024.09 – 2027.06`
-- **学业成绩**：GPA `3.92 / 4.00`（专业前 3%）
+- **学业成绩**：GPA `3. / 4.00`（专业前 3%）
 - **指导教师**：李华 教授（智能电路与嵌入式系统实验室）
 - **研究方向**：高速混合信号采集前端、FPGA 实时信号处理加速、嵌入式软件与轻量级边缘推理算法
 
-### 某某大学 · 电子信息工程（工学学士，荣誉学位） &nbsp; `2020.09 – 2024.06`
-- **学业成绩**：GPA `3.88 / 4.00`（专业排名 `4 / 120`）
-- **核心课程**：模拟电子技术 (`97`) · 数字电路与逻辑设计 (`98`) · 信号与系统 (`96`) · 数字信号处理 (`95`) · 嵌入式系统设计 (`98`) · 自动控制原理 (`95`)
-
+### 西安交通大学城市学院 · 通信工程（工学学士） &nbsp; `2020.09 – 2024.06`
+- **学业成绩**：GPA `3.41 / 4.00`（专业排名 `2 / 50`）
+- **核心课程**：电路与模拟电子技术 · 数字电路设计 · 信号与系统 · 数字信号处理· 通信原理· 电子通信技术
 ---
 
 ## 💼 科研与工作经历 · Research & Work Experience
