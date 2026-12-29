@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" width="420" height="220">
+  <rect width="420" height="220" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <!-- Top-left Role Badge -->
+  <rect x="0" y="14" width="164" height="26" rx="4" fill="#1e40af"/>
+  <text x="12" y="31" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">R&amp;D Intern · 2026.06–12</text>
+  <!-- Clickable Repo Indicator Badge -->
+  <rect x="316" y="14" width="90" height="24" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
+  <text x="361" y="30" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#1d4ed8">Open Source ↗</text>
+  <!-- System Pipeline -->
+  <rect x="22" y="64" width="108" height="72" rx="7" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+  <text x="76" y="92" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#065f46">6-Layer PCB</text>
+  <text x="76" y="109" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" fill="#047857">Low-Noise AFE</text>
+  <text x="76" y="124" text-anchor="middle" font-family="monospace" font-size="9" fill="#059669">+1.4 bit ENOB</text>
+
+  <line x1="130" y1="100" x2="152" y2="100" stroke="#64748b" stroke-width="1.8"/>
+  <polygon points="152,96 160,100 152,104" fill="#64748b"/>
+
+  <rect x="160" y="64" width="112" height="72" rx="7" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="216" y="92" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#1e3a8a">Zynq FPGA</text>
+  <text x="216" y="109" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" fill="#1d4ed8">Verilog / HLS DSP</text>
+  <text x="216" y="124" text-anchor="middle" font-family="monospace" font-size="9" fill="#2563eb">1.8ms · -41% Pwr</text>
+
+  <line x1="272" y1="100" x2="294" y2="100" stroke="#64748b" stroke-width="1.8"/>
+  <polygon points="294,96 302,100 294,104" fill="#64748b"/>
+
+  <rect x="302" y="64" width="96" height="72" rx="7" fill="#faf5ff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="350" y="92" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#4c1d95">Linux DMA</text>
+  <text x="350" y="109" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" fill="#6d28d9">C++ Driver</text>
+  <text x="350" y="124" text-anchor="middle" font-family="monospace" font-size="9" fill="#7c3aed">Waveform UI</text>
+
+  <text x="210" y="182" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#334155">Multi-Channel High-Speed Acquisition &amp; Edge FPGA Platform</text>
+  <text x="210" y="200" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" fill="#64748b">Click to open GitHub Repository (Replace with your hardware / system photo)</text>
+</svg>
