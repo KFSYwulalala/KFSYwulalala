@@ -4,7 +4,7 @@
 
 **Hardware & Circuits · Embedded / FPGA Systems · Real-Time Software · DSP & Edge Algorithms**
 
-📍 Xi'an, China &nbsp;·&nbsp; 📧 `kuifengchen5@gmail.com`
+📍 Xi'an, China &nbsp;·&nbsp; 📧 `chenkuifengxatu@st.xatu.edu.cn`
 
 <br/>
 
