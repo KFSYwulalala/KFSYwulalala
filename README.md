@@ -3,7 +3,7 @@
 # 陈奎龙 · Kuilong Chen
 
 **Hardware & Circuits · Embedded / FPGA Systems · Real-Time Software · DSP & Edge Algorithms**  
-📍 Beijing, China &nbsp;·&nbsp; 📧 `your.email@example.edu`
+📍 Xi'an, China &nbsp;·&nbsp; 📧 `kuifengchen5@gmail.com`
 
 [![Email](https://img.shields.io/badge/Email-Contact_Me-1d4ed8?style=flat-square&logo=gmail&logoColor=white)](mailto:kuifengchen5@gmail.com)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Publications-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/)
