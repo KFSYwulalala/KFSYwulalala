@@ -44,23 +44,30 @@ Hi! I'm Kuilong Chen, an engineer and researcher working across the full **Hardw
 <p align="right">
   <img align="left" src="assets/logo-spbpu-bar.svg" height="60" alt="Peter the Great St.Petersburg Polytechnic University" />
   <code>2026.09 – 2027.03</code><br clear="left"/>
+  
 </p>
 - **学位专业**：检测技术与自动化装置（联合培养硕士生）
 - **指导教师**：Popov Stanislav Olegovich
 - **研究方向**：高速混合信号采集前端、FPGA 实时信号处理加速、嵌入式软件与轻量级边缘推理算法
+
 <br/>
+
 <p align="right">
   <img align="left" src="assets/logo-xatu-bar.png" height="70" alt="西安工业大学 Xi'an Technological University" />
   <code>2025.09 – 2028.06</code><br clear="left"/>
+  
 </p>
 - **学位专业**：检测技术与自动化装置（工学硕士）
 - **学业成绩**：GPA `3.4 / 4.00`（专业前 3%）
 - **指导教师**：宋晓华 副教授（电子信息工程学院）
 - **研究方向**：高速混合信号采集前端、FPGA 实时信号处理加速、嵌入式软件与轻量级边缘推理算法
+
 <br/>
+
 <p align="right">
   <img align="left" src="assets/logo-xjtucc-bar.png" height="46" alt="西安交通大学城市学院 Xi'an Jiaotong University City College" />
   <code>2020.09 – 2024.06</code><br clear="left"/>
+  
 </p>
 - **学位专业**：通信工程（工学学士）
 - **学业成绩**：GPA `3.41 / 4.00`（专业排名 `2 / 50`）
