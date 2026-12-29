@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" width="420" height="220">
+  <rect width="420" height="220" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <!-- Corner Award Badge -->
+  <rect x="0" y="14" width="182" height="26" rx="4" fill="#0369a1"/>
+  <text x="12" y="31" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">嵌入式芯片竞赛 2024 · 国一</text>
+  <!-- SoC System Diagram -->
+  <rect x="30" y="60" width="170" height="104" rx="8" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="115" y="82" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#0c4a6e">PS (ARM Cortex-A)</text>
+  <rect x="46" y="94" width="138" height="24" rx="4" fill="#e0f2fe"/><text x="115" y="110" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" fill="#0369a1">Embedded Linux + DMA</text>
+  <rect x="46" y="126" width="138" height="24" rx="4" fill="#f0f9ff"/><text x="115" y="142" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" fill="#0369a1">Real-Time Control App</text>
+
+  <rect x="220" y="60" width="170" height="104" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="305" y="82" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#1e3a8a">PL (FPGA Fabric)</text>
+  <rect x="236" y="94" width="138" height="24" rx="4" fill="#dbeafe"/><text x="305" y="110" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" fill="#1d4ed8">Verilog DSP Pipeline</text>
+  <rect x="236" y="126" width="138" height="24" rx="4" fill="#dbeafe"/><text x="305" y="142" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" fill="#1d4ed8">Hardware Accelerator</text>
+
+  <line x1="200" y1="112" x2="220" y2="112" stroke="#0284c7" stroke-width="2"/>
+  <text x="210" y="194" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" fill="#64748b">FPGA Track · 1st Prize (Replace with competition demo / certificate)</text>
+</svg>
