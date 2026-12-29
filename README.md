@@ -5,7 +5,7 @@
 **Hardware & Circuits · Embedded / FPGA Systems · Real-Time Software · DSP & Edge Algorithms**  
 📍 Beijing, China &nbsp;·&nbsp; 📧 `your.email@example.edu`
 
-[![Email](https://img.shields.io/badge/Email-Contact_Me-1d4ed8?style=flat-square&logo=gmail&logoColor=white)](mailto:your.email@example.edu)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-1d4ed8?style=flat-square&logo=gmail&logoColor=white)](mailto:kuifengchen5@gmail.com)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Publications-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/)
 [![ORCID](https://img.shields.io/badge/ORCID-Academic_ID-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/)
