@@ -46,6 +46,7 @@ Hi! I'm Kuilong Chen, an engineer and researcher working across the full **Hardw
   <code>2026.09 – 2027.03</code><br clear="left"/>
   
 </p>
+
 - **学位专业**：检测技术与自动化装置（联合培养硕士生）
 - **指导教师**：Popov Stanislav Olegovich
 - **研究方向**：高速混合信号采集前端、FPGA 实时信号处理加速、嵌入式软件与轻量级边缘推理算法
@@ -57,6 +58,7 @@ Hi! I'm Kuilong Chen, an engineer and researcher working across the full **Hardw
   <code>2025.09 – 2028.06</code><br clear="left"/>
   
 </p>
+
 - **学位专业**：检测技术与自动化装置（工学硕士）
 - **学业成绩**：GPA `3.4 / 4.00`（专业前 3%）
 - **指导教师**：宋晓华 副教授（电子信息工程学院）
@@ -69,6 +71,7 @@ Hi! I'm Kuilong Chen, an engineer and researcher working across the full **Hardw
   <code>2020.09 – 2024.06</code><br clear="left"/>
   
 </p>
+
 - **学位专业**：通信工程（工学学士）
 - **学业成绩**：GPA `3.41 / 4.00`（专业排名 `2 / 50`）
 - **核心课程**：电路与模拟电子技术 · 数字电路设计 · 信号与系统 · 数字信号处理 · 通信原理 · 电子通信技术
