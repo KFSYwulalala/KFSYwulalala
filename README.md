@@ -1,81 +1,124 @@
-# 张明远 (Mingyuan Zhang)
+<div align="center">
 
-**M.S. Student in Electronic Science and Technology** · School of Electronic and Information Engineering, Example University  
-📍 Beijing, China &nbsp;|&nbsp; 📧 `your.email@example.edu` &nbsp;|&nbsp; 🔬 **Hardware · Circuits · Embedded/FPGA · Software · Algorithms**
+# 张明远 · Mingyuan Zhang
+
+**Electronic Engineering · Hardware & Circuits · Embedded/FPGA · Software · Algorithms**  
+*M.S. Student · School of Electronic and Information Engineering, Example University · Beijing, China*
 
 [![Email](https://img.shields.io/badge/Email-your.email%40example.edu-1d4ed8?style=flat-square&logo=gmail&logoColor=white)](mailto:your.email@example.edu)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0000--0000--0000-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/)
 
+</div>
+
 ---
 
-## 👤 About Me / 个人简介
+## 👤 个人简介 · About Me
 
-I am an M.S. student in Electronic Science and Technology at **Example University**, advised by Prof. Hua Li. Previously, I earned my B.Eng. in Electronic Information Engineering (Top 5%) from Example University. My research and engineering work spans the full **Hardware → Circuits → Embedded/FPGA → Software → Algorithms** stack, focusing on **analog/mixed-signal circuits, high-speed PCB & FPGA acceleration, embedded firmware, and real-time DSP / edge AI algorithms**.
+电子科学与技术硕士在读，本科毕业于电子信息工程专业（专业前 5%）。研究与工程路线贯通 **硬件电路 → 嵌入式与 FPGA 系统 → 底层软件驱动 → 信号处理与边缘智能算法**，致力于从电路级效率到算法级智能的全栈软硬件协同设计。
 
-电子科学与技术硕士在读，本科毕业于电子信息工程专业（专业前 5%）。研究与工程路线贯通**硬件电路设计、高速 PCB 与 FPGA 硬件加速、嵌入式底层软件开发、数字信号处理与边缘智能算法**，致力于从电路到算法的全栈软硬件协同优化。
+I am an M.S. student in Electronic Science and Technology at **Example University**, advised by Prof. Hua Li. My work spans the full **Hardware → Circuits → Embedded/FPGA → Software → Algorithms** stack, focusing on analog/mixed-signal circuits, high-speed PCB & FPGA acceleration, embedded firmware, and real-time DSP / edge AI algorithms.
 
 > [!NOTE]
-> **Ph.D. & R&D Opportunities / 申博与求职意向**  
-> I am actively seeking **Fall 2027 Ph.D. positions (ECE / EE / CS)** worldwide, as well as R&D roles in **Hardware, Circuits, Embedded/FPGA Systems, and Edge Algorithms**. Feel free to reach out via email!  
-> 正在积极申请 **2027 Fall 海内外博士（Ph.D.）**，同时对硬件/电路、嵌入式/FPGA 系统及边缘算法方向的研发岗位或实习保持开放，欢迎邮件联系！
+> **申博与求职意向 · Ph.D. & R&D Opportunities**  
+> 正在积极申请 **2027 Fall 海内外博士（ECE / EE / CS）**，同时对**硬件/电路、嵌入式/FPGA 系统及边缘算法**方向的研发岗位与实习保持开放，欢迎通过邮件交流合作！
 
 ---
 
-## 📢 News / 最新动态
+## 📢 最新动态 · News
 
-- **`2026.10`** · Our paper *"A 14.2-ENOB Low-Power Mixed-Signal Sensor Front-End with On-Chip Adaptive Artifact Cancellation"* was accepted by **IEEE TCAS-I**!
-- **`2026.06`** · Joined Frontier Silicon & Smart Hardware Institute as a **Hardware & Edge Algorithm R&D Intern**.
-- **`2026.02`** · Our FPGA hardware-software co-design paper *"FlexDSP-Accel"* was accepted by **DAC 2026 (CCF-A)**!
-- **`2025.11`** · Awarded the **National Scholarship for Graduate Students** (研究生国家奖学金, Top 2%).
+- **`2026.10`** · 第一作者论文被电路与系统顶刊 **IEEE TCAS-I** 录用！
+- **`2026.06`** · 加入前沿芯片与智能硬件研究院，担任**硬件与边缘算法研发实习生**。
+- **`2026.02`** · 边缘 FPGA 软硬件协同加速论文被 **DAC 2026 (CCF-A)** 接收。
+- **`2025.11`** · 荣获 2025 年度**研究生国家奖学金**（Top 2%）。
 
 ---
 
-## 📚 Selected Publications / 代表性论文
+## 🎓 教育背景 · Education
+
+| 时间 | 院校与专业 | 成绩与方向 |
+| :--- | :--- | :--- |
+| **2024.09 – 2027.06** | **某某大学** · 电子科学与技术（工学硕士） | GPA `3.92 / 4.00`（前 3%）· 导师：李华 教授 |
+| **2020.09 – 2024.06** | **某某大学** · 电子信息工程（工学学士，荣誉学位） | GPA `3.88 / 4.00`（4 / 120）· 核心：模电(97)、数电(98)、DSP(95)、嵌入式(98) |
+
+---
+
+## 💼 科研与工作经历 · Research & Work Experience
+
+### 1. 硬件与边缘算法研发实习生 · 前沿芯片与智能硬件研究院 *(2026.06 – 2026.12)*
+> 负责高速混合信号采集硬件、FPGA 实时处理加速与嵌入式 Linux 驱动联调。
+
+<details open>
+<summary><b>📦 项目详情：多通道高速混合信号采集与 FPGA 实时边缘处理平台（点击折叠 / 展开）</b></summary>
+<br/>
+
+- **项目背景**：面向高精度工业/传感场景，解决多通道高速采集噪声大与后端实时处理延迟高的问题。
+- **硬件与电路**：独立完成 6 层高速混合信号采集板原理图与 PCB Layout，重点优化低噪声模拟前端（AFE）、差分阻抗匹配与电源完整性（SI/PI），实测有效位数（ENOB）提升 **1.4 bit**。
+- **FPGA 与算法**：在 Xilinx Zynq UltraScale+ 平台基于 Verilog / Vitis HLS 实现多通道实时数字滤波与 INT8 量化推理核，端到端处理延迟降至 **1.8 ms**，系统功耗降低 **41%**。
+- **底层软件**：基于 C/C++ 与 Embedded Linux 编写高速 DMA 驱动及上位机实时波形诊断工具，完成整机 Bring-Up 与稳定性验证。
+
+</details>
+
+<br/>
+
+### 2. 研究生科研助理 · 某某大学智能电路与嵌入式系统实验室 *(2024.09 – 至今)*
+> 围绕低功耗模拟前端电路、嵌入式多传感器同步采集与边缘去噪算法开展科研与工程原型研制。
+
+<details>
+<summary><b>📦 项目详情：面向可穿戴传感的低功耗混合信号前端与片上自适应去噪系统（点击展开）</b></summary>
+<br/>
+
+- **项目背景**：可穿戴生物电传感设备受限于微瓦级功耗预算与复杂运动伪影干扰，传统纯软件滤波难以兼顾实时性与精度。
+- **电路与硬件**：参与设计斩波稳定低噪声仪表放大器与低功耗 SAR ADC 采集链路，完成测试验证板绘制与示波器/频谱仪指标测试。
+- **嵌入式与算法**：基于 STM32H7 + FreeRTOS 构建多传感器同步采集与低功耗调度固件，部署轻量化自适应去噪算法，实现 **18.5 μW/通道** 功耗下 **14.2-bit ENOB** 与 **+24 dB** 伪影抑制。
+- **项目产出**：形成第一作者 IEEE TCAS-I 论文 1 篇、DAC 论文 1 篇，并指导本科生团队获全国电赛奖项。
+
+</details>
+
+---
+
+## 📚 发表的论文 · Publications
 
 <table>
   <tr>
     <td width="38%" align="center" valign="middle">
-      <img src="assets/pub-tcas.svg" alt="IEEE TCAS-I 2026 Teaser" width="100%" />
+      <img src="assets/pub-tcas.svg" alt="IEEE TCAS-I 2026" width="100%" />
     </td>
     <td width="62%" valign="top">
       <strong><a href="https://ieeexplore.ieee.org/">A 14.2-ENOB Low-Power Mixed-Signal Sensor Front-End with On-Chip Adaptive Artifact Cancellation</a></strong><br/>
       <strong>Mingyuan Zhang*</strong>, Wei Chen*, Ming Wang, Hua Li†<br/>
       <em>IEEE Transactions on Circuits and Systems I (TCAS-I), 2026 · JCR Q1</em>
       <ul>
-        <li>Co-designs a chopper-stabilized analog front-end and on-chip adaptive DSP core, achieving 14.2-bit ENOB at 18.5 μW/ch with +24 dB artifact rejection.</li>
-        <li>结合低噪声模拟前端电路与片上自适应伪影消除算法，在微瓦级功耗下实现高精度多通道传感采集。</li>
+        <li>结合低噪声模拟前端电路与片上自适应伪影消除算法，在 18.5 μW/通道功耗下达到 14.2-bit ENOB 与 +24 dB 伪影抑制。</li>
       </ul>
       <a href="https://ieeexplore.ieee.org/"><code>[Paper]</code></a> &nbsp; <a href="https://github.com/KFSYwulalala"><code>[Code]</code></a>
     </td>
   </tr>
   <tr>
     <td width="38%" align="center" valign="middle">
-      <img src="assets/pub-dac.svg" alt="DAC 2026 Teaser" width="100%" />
+      <img src="assets/pub-dac.svg" alt="DAC 2026" width="100%" />
     </td>
     <td width="62%" valign="top">
       <strong><a href="https://arxiv.org/">FlexDSP-Accel: Hardware-Software Co-Design of Reconfigurable Sparse Signal Accelerators on Edge FPGAs</a></strong><br/>
       <strong>Mingyuan Zhang</strong>, Lin Zhao, Hua Li†<br/>
       <em>ACM/IEEE Design Automation Conference (DAC), 2026 · CCF-A</em>
       <ul>
-        <li>Proposes a unified reconfigurable MAC array and double-buffered BRAM pipeline on Zynq UltraScale+, delivering 2.8× energy efficiency and sub-2ms latency.</li>
-        <li>面向边缘 FPGA 提出可重构稀疏信号处理与神经网络融合加速器，实现 2.8 倍能效提升与毫秒级确定性延迟。</li>
+        <li>面向边缘 FPGA 提出可重构稀疏信号处理与神经网络融合加速器，在 Zynq UltraScale+ 上实现 2.8× 能效提升与亚 2ms 延迟。</li>
       </ul>
       <a href="https://arxiv.org/"><code>[Paper]</code></a> &nbsp; <a href="https://github.com/KFSYwulalala"><code>[Code]</code></a>
     </td>
   </tr>
   <tr>
     <td width="38%" align="center" valign="middle">
-      <img src="assets/pub-icassp.svg" alt="IEEE ICASSP 2025 Teaser" width="100%" />
+      <img src="assets/pub-icassp.svg" alt="IEEE ICASSP 2025" width="100%" />
     </td>
     <td width="62%" valign="top">
       <strong><a href="https://ieeexplore.ieee.org/">Sub-Millisecond Adaptive Kalman-Neural Filtering for Noisy Industrial Sensor Streams on Microcontrollers</a></strong><br/>
       Lin Zhao, <strong>Mingyuan Zhang</strong>, Hua Li†<br/>
       <em>IEEE ICASSP, 2025</em>
       <ul>
-        <li>Fuses classical Kalman filtering with INT8-quantized lightweight neural models, running in 0.64 ms with 28 KB SRAM on ARM Cortex-M7 MCUs.</li>
-        <li>将卡尔曼滤波与 INT8 量化轻量网络融合部署于 Cortex-M7 单片机，实现亚毫秒级工业传感信号实时去噪。</li>
+        <li>融合卡尔曼滤波与 INT8 量化轻量网络，在 ARM Cortex-M7 单片机上仅占用 28 KB SRAM，实现 0.64 ms 实时去噪推理。</li>
       </ul>
       <a href="https://ieeexplore.ieee.org/"><code>[Paper]</code></a>
     </td>
@@ -84,76 +127,67 @@ I am an M.S. student in Electronic Science and Technology at **Example Universit
 
 ---
 
-## 🏆 Honors & Awards / 代表性荣誉与获奖
+## 🏆 竞赛与荣誉 · Competitions & Honors
+
+### 竞赛作品 · Selected Competition Works
 
 <table>
   <tr>
     <td width="38%" align="center" valign="middle">
-      <img src="assets/award-nuedc.svg" alt="NUEDC First Prize" width="100%" />
+      <img src="assets/award-nuedc.svg" alt="NUEDC 2023" width="100%" />
     </td>
     <td width="62%" valign="top">
-      <strong>National First Prize, National Undergraduate Electronics Design Contest (NUEDC 2023)</strong><br/>
-      <em>全国大学生电子设计竞赛 · 全国一等奖 &nbsp;|&nbsp; Hardware &amp; Algorithm Lead (硬件与算法负责人)</em>
+      <strong>全国大学生电子设计竞赛（NUEDC 2023）· 全国一等奖</strong><br/>
+      <em>硬件电路与算法负责人 &nbsp;|&nbsp; Hardware &amp; Algorithm Lead</em>
       <ul>
-        <li>Designed a 4-layer high-speed analog front-end &amp; STM32+FPGA real-time signal measurement and closed-loop control system within 4 days.</li>
-        <li>4 天 3 夜完成模拟前端电路设计、多层 PCB 制板焊接、FPGA 高速采样与闭环控制算法联调，所有测试指标满分通过。</li>
+        <li>设计基于模拟前端 + STM32 + FPGA 的高速信号测量与闭环控制系统，4 天 3 夜完成制板焊接与整机满分联调。</li>
       </ul>
+      <details>
+        <summary><b>🔍 点击查看竞赛作品详情（硬件 / 算法 / 指标）</b></summary>
+        <ul>
+          <li><b>硬件电路</b>：4 层高速采集与驱动 PCB，包含低噪放大滤波前端、程控增益与隔离电源模块。</li>
+          <li><b>软件与算法</b>：FPGA 实现高速 ADC 采样与 FFT 频谱提取，STM32 完成 PID 闭环控制与人机交互显示。</li>
+          <li><b>测试结果</b>：测量精度误差 &lt; 0.3%，响应时间 &lt; 10 ms，全部基础与发挥指标满分通过。</li>
+        </ul>
+      </details>
     </td>
   </tr>
   <tr>
     <td width="38%" align="center" valign="middle">
-      <img src="assets/award-embedded.svg" alt="Embedded Chip Competition First Prize" width="100%" />
+      <img src="assets/award-embedded.svg" alt="Embedded Chip Competition 2024" width="100%" />
     </td>
     <td width="62%" valign="top">
-      <strong>First Prize, National College Embedded Chip &amp; System Design Competition (2024)</strong><br/>
-      <em>全国大学生嵌入式芯片与系统设计竞赛 · 全国一等奖 &nbsp;|&nbsp; Team Leader · FPGA Track (队长)</em>
+      <strong>全国大学生嵌入式芯片与系统设计竞赛（2024）· 全国一等奖</strong><br/>
+      <em>队长 · FPGA 赛道 &nbsp;|&nbsp; Team Leader</em>
       <ul>
-        <li>Built an end-to-end Zynq SoC edge inspection platform integrating Verilog DSP pipelines, Embedded Linux DMA drivers, and quantized anomaly detection.</li>
-        <li>主导基于 Zynq 异构片上系统的实时工业检测平台，打通 FPGA 硬件加速核、Linux DMA 驱动与边缘智能推理全链路。</li>
+        <li>基于 Zynq 异构片上系统构建边缘实时工业检测平台，打通 FPGA 硬件加速、Linux DMA 驱动与边缘推理全链路。</li>
       </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="38%" align="center" valign="middle">
-      <img src="assets/award-scholarship.svg" alt="National Scholarship" width="100%" />
-    </td>
-    <td width="62%" valign="top">
-      <strong>National Scholarship for Graduate &amp; Undergraduate Students (2025, 2023, 2022)</strong><br/>
-      <em>研究生 / 本科生国家奖学金（中华人民共和国教育部） &nbsp;|&nbsp; Top 2%</em>
-      <ul>
-        <li>Awarded three times for outstanding academic performance (M.S. GPA 3.92/4.00, Top 3%) and first-author publications in IEEE circuits and hardware venues.</li>
-        <li>凭借优异学业成绩（硕士专业前 3%）及电路与硬件顶刊/顶会论文成果，连续多次获评国家奖学金。</li>
-      </ul>
+      <details>
+        <summary><b>🔍 点击查看竞赛作品详情（架构 / 加速 / 成果）</b></summary>
+        <ul>
+          <li><b>系统架构</b>：PS 端（ARM Cortex-A）运行 Embedded Linux 负责调度与通信，PL 端（FPGA）部署定制硬件加速核。</li>
+          <li><b>核心亮点</b>：使用 Verilog 实现流水线滤波与 INT8 特征提取核，通过 AXI-DMA 零拷贝传输，吞吐较纯 CPU 提升 6.5×。</li>
+          <li><b>开源资料</b>：完整原理图、Verilog 源码与实机演示视频可在后续替换为项目仓库链接。</li>
+        </ul>
+      </details>
     </td>
   </tr>
 </table>
 
----
+### 奖学金与荣誉称号 · Scholarships & Honors
 
-## 🎓 Education / 教育背景
-
-- **M.S. in Electronic Science and Technology**, Example University *(2024.09 – 2027.06)*  
-  GPA: `3.92 / 4.00` (Top 3%) · Advisor: Prof. Hua Li (Smart Circuits & Embedded Systems Lab)
-- **B.Eng. in Electronic Information Engineering (Honors)**, Example University *(2020.09 – 2024.06)*  
-  GPA: `3.88 / 4.00` (Rank 4 / 120) · Core: Analog Electronics (97), Digital Logic (98), DSP (95), Embedded Systems (98)
+- **`2025`** · **研究生国家奖学金**（中华人民共和国教育部，全院前 2%）
+- **`2024`** · **北京市普通高等学校优秀毕业生**（全校前 5%）
+- **`2023`** · **本科生国家奖学金**（连续两年获得）
+- **`2022`** · **本科生国家奖学金** · 校级三好学生标兵
 
 ---
 
-## 💼 Research & Engineering Experience / 科研与工程经历
+## 🛠️ 技能 · Skills
 
-- **Hardware & Edge Algorithm R&D Intern**, Frontier Silicon & Smart Hardware Institute *(2026.06 – 2026.12)*
-  - Designed a 6-layer high-speed mixed-signal acquisition PCB (low-noise AFE, SI/PI optimization), improving ENOB by 1.4 bits.
-  - Implemented Verilog/HLS real-time filtering & quantized neural kernels on Zynq UltraScale+ (1.8 ms latency, 41% lower power) and Embedded Linux DMA drivers.
-- **Graduate Research Assistant**, Smart Circuits & Embedded Systems Lab, Example University *(2024.09 – Present)*
-  - Co-designed low-power sensor front-end circuits and STM32H7 + FreeRTOS firmware for synchronized multi-sensor acquisition and on-device DSP.
-
----
-
-## 🛠️ Hardware, Software & Algorithm Stack / 软硬件与算法技术栈
-
-| Layer | Skills & Tools |
+| 方向 | 掌握技术与工具 |
 | :--- | :--- |
-| **Hardware & Circuits (硬件与电路)** | `Altium Designer` · `KiCad` · `Cadence Virtuoso` · `LTspice / Multisim` · `6-Layer High-Speed PCB` · `SI/PI` · `Oscilloscope / Logic Analyzer` |
-| **Embedded & FPGA (嵌入式与 FPGA)** | `Verilog / SystemVerilog` · `Vitis HLS` · `Vivado / Quartus` · `STM32 / ARM Cortex-M/A` · `FreeRTOS` · `Embedded Linux` · `SPI / I2C / CAN / DMA` |
-| **Software & Algorithms (软件与算法)** | `C / C++` · `Python` · `MATLAB / Simulink` · `PyTorch` · `DSP (FFT / FIR / Kalman)` · `Control (PID / FOC)` · `TinyML / ONNX Quantization` |
-| **Languages & Service (语言与服务)** | Chinese (Native), English (TOEFL 106 / GRE 326) · Reviewer: IEEE TCAS-I, ISCAS · TA: Analog Electronics, Embedded Systems |
+| **硬件与电路** | `Altium Designer` · `KiCad` · `Cadence Virtuoso` · `LTspice / Multisim` · `多层高速 PCB Layout` · `模拟/数字电路设计` · `信号与电源完整性 (SI/PI)` |
+| **嵌入式与 FPGA** | `Verilog / SystemVerilog` · `Vivado / Quartus` · `Vitis HLS` · `STM32 / ARM Cortex-M/A` · `FreeRTOS` · `Embedded Linux` · `SPI / I2C / UART / CAN / DMA` |
+| **软件与算法** | `C / C++` · `Python` · `MATLAB / Simulink` · `PyTorch` · `数字信号处理 (FFT / FIR / 卡尔曼滤波)` · `控制算法 (PID / FOC)` · `边缘部署与量化 (TinyML / ONNX)` |
+| **仪器与工程工具** | `示波器` · `逻辑分析仪` · `频谱分析仪` · `信号发生器` · `Git` · `Linux` · `Docker` · `LaTeX` |
