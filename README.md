@@ -43,9 +43,7 @@ Hi! I'm Kuilong Chen, an engineer and researcher working across the full **Hardw
 
 - **Peter the Great St.Petersburg Polytechnic University** · 检测技术与自动化装置（联合培养硕士生） &nbsp; `2026.09 – 2027.03`
   **指导教师**：Popov Stanislav Olegovich
-**研究方向**：高速混合信号采集前端、FPGA 实时信号处理加速、嵌入式软件与轻量级边缘推理算法
-
-  
+  **研究方向**：高速混合信号采集前端、FPGA 实时信号处理加速、嵌入式软件与轻量级边缘推理算法
   
 - **西安工业大学 (Xi'an Technological University)** · 检测技术与自动化装置（工学硕士） &nbsp; `2025.09 – 2028.06`  
   **学业成绩**：GPA `3.4 / 4.00`（专业前 3%） &nbsp;|&nbsp; **指导教师**：宋晓华 副教授（电子信息工程学院）  
