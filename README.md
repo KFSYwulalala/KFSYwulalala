@@ -41,11 +41,9 @@ Hi! I'm Kuilong Chen, an engineer and researcher working across the full **Hardw
 
 ## 🎓 教育背景 · Education
 
-<p align="right">
-  <img align="left" src="assets/logo-spbpu-bar.svg" height="63" alt="Peter the Great St.Petersburg Polytechnic University" /> （QS：500）
-  <code>2026.09 – 2027.03</code><br clear="left"/>
-  
-</p>
+<img align="left" src="assets/logo-spbpu-bar.svg" height="63" alt="Peter the Great St.Petersburg Polytechnic University" />
+<div align="right"><code>2026.09 – 2027.03</code></div>
+<div><b>（QS：500）</b><br clear="left"/></div>
 
 - **学位专业**：检测技术与自动化装置（联合培养硕士生）
 - **指导教师**：Popov Stanislav Olegovich
