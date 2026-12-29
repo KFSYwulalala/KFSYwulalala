@@ -1,49 +1,46 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="陈奎龙 · Kuilong Chen — Hardware, Embedded/FPGA, Software & Algorithms" width="100%" />
-</p>
+<div align="center">
+
+# 陈奎龙 · Kuilong Chen
+
+**Hardware & Circuits · Embedded / FPGA Systems · Real-Time Software · DSP & Edge Algorithms**
+
+Xi'an, China &nbsp;·&nbsp; `kuifengchen5@gmail.com`
+
+</div>
+
+---
 
 ## 个人简介 · About Me
 
-Hi! 我是陈奎龙，专注于**电子系统与软硬件协同研发**，工作贯通 **硬件电路 → 嵌入式与 FPGA 架构 → 底层驱动软件 → 实时信号处理与边缘智能算法**，注重从物理层信噪比、电源/信号完整性到片上算力与算法延迟的端到端优化。
+Hi! 我是陈奎龙，一名专注于**软硬件协同与电子系统全栈研发**的技术研究者与工程师。我的工作贯通 **硬件电路 → 嵌入式与 FPGA 架构 → 底层驱动软件 → 实时信号处理与边缘智能算法**，注重从物理层信噪比、电源/信号完整性到片上算力与算法延迟的端到端系统优化。
 
-Hi! I'm Kuilong Chen, an engineer and researcher working across the **Hardware → Circuits → Embedded/FPGA → Low-Level Software → DSP & Edge AI** stack, bridging circuit-level efficiency with real-time algorithmic performance.
+Hi! I'm Kuilong Chen, an engineer and researcher working across the full **Hardware → Circuits → Embedded/FPGA → Low-Level Software → DSP & Edge AI** stack, bridging circuit-level efficiency with real-time algorithmic performance on resource-constrained systems.
 
 - **硬件与电路**：低噪声模拟/混合信号前端（AFE）、多层高速 PCB Layout、SI/PI 仿真与示波器/频谱仪硬件 Bring-Up
-- **FPGA 与嵌入式**：Verilog / Vitis HLS 硬件加速、Zynq 异构片上系统、STM32 / ARM Cortex-M/A、FreeRTOS 与 Linux 驱动
-- **信号处理与算法**：实时数字滤波（FFT / FIR / 卡尔曼滤波）、闭环控制（PID / FOC）与 INT8 量化边缘推理（TinyML）
+- **FPGA 与嵌入式**：Verilog / Vitis HLS 硬件加速、Zynq 异构片上系统、STM32 / ARM Cortex-M/A、FreeRTOS 与 Embedded Linux 驱动
+- **信号处理与算法**：实时数字滤波（FFT / FIR / 卡尔曼滤波）、闭环控制（PID / FOC）与 INT8 量化边缘推理部署（TinyML）
 
 > [!NOTE]
-> **申博与求职意向**：正在积极申请 **2027 Fall 海内外博士（ECE / EE / CS）**，同时对**硬件电路、FPGA/嵌入式系统及边缘算法研发**岗位或实习保持开放，欢迎邮件联系：`kuifengchen5@gmail.com`
+> **申博与求职意向 · Ph.D. & R&D Opportunities**  
+> 正在积极申请 **2027 Fall 海内外博士（ECE / EE / CS）**，同时对**硬件电路、FPGA/嵌入式系统及边缘算法研发**岗位或实习保持开放，欢迎通过邮件交流！
 
 ---
 
 ## 最新动态 · News
 
-- **2026.11** — 荣获 2026 年度**研究生国家奖学金**（Top 2%）。
+- `2026.11` &nbsp; 荣获 2026 年度**研究生国家奖学金**（Top 2%）。
 
 ---
 
 ## 教育背景 · Education
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>西安工业大学</strong><br/>
-      <sub>Xi'an Technological University</sub><br/><br/>
-      <b>检测技术与自动化装置</b> · 工学硕士<br/>
-      <sub>2024.09 – 2027.06 &nbsp;|&nbsp; GPA 3. / 4.00（专业前 3%）</sub><br/><br/>
-      <sub><b>导师</b>：李华 教授（智能电路与嵌入式系统实验室）<br/>
-      <b>方向</b>：高速混合信号采集前端、FPGA 实时信号处理加速、嵌入式软件与轻量级边缘推理算法</sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong>西安交通大学城市学院</strong><br/>
-      <sub>Xi'an Jiaotong University City College</sub><br/><br/>
-      <b>通信工程</b> · 工学学士<br/>
-      <sub>2020.09 – 2024.06 &nbsp;|&nbsp; GPA 3.41 / 4.00（排名 2 / 50）</sub><br/><br/>
-      <sub><b>核心课程</b>：电路与模拟电子技术 · 数字电路设计 · 信号与系统 · 数字信号处理 · 通信原理 · 电子通信技术</sub>
-    </td>
-  </tr>
-</table>
+- **西安工业大学 (Xi'an Technological University)** · 检测技术与自动化装置（工学硕士） &nbsp; `2024.09 – 2027.06`  
+  **学业成绩**：GPA `3. / 4.00`（专业前 3%） &nbsp;|&nbsp; **指导教师**：李华 教授（智能电路与嵌入式系统实验室）  
+  **研究方向**：高速混合信号采集前端、FPGA 实时信号处理加速、嵌入式软件与轻量级边缘推理算法
+
+- **西安交通大学城市学院 (Xi'an Jiaotong University City College)** · 通信工程（工学学士） &nbsp; `2020.09 – 2024.06`  
+  **学业成绩**：GPA `3.41 / 4.00`（专业排名 `2 / 50`）  
+  **核心课程**：电路与模拟电子技术 · 数字电路设计 · 信号与系统 · 数字信号处理 · 通信原理 · 电子通信技术
 
 ---
 
