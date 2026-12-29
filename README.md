@@ -42,8 +42,8 @@ Hi! I'm Kuilong Chen, an engineer and researcher working across the full **Hardw
 ## 🎓 教育背景 · Education
 
 <p>
-  <img align="right" src="assets/date-spbpu.svg" height="42" alt="2026.09 – 2027.03" />
-  <img src="assets/logo-spbpu-bar.svg" height="42" alt="Peter the Great St.Petersburg Polytechnic University" />
+  <img align="right" src="assets/date-spbpu.svg" height="48" alt="2026.09 – 2027.03" />
+  <img src="assets/logo-spbpu-bar.svg" height="48" alt="Peter the Great St.Petersburg Polytechnic University" />
 </p>
 
 - **学位专业**：检测技术与自动化装置（联合培养硕士生） &nbsp;|&nbsp; **指导教师**：Popov Stanislav Olegovich
@@ -52,8 +52,8 @@ Hi! I'm Kuilong Chen, an engineer and researcher working across the full **Hardw
 <br/>
 
 <p>
-  <img align="right" src="assets/date-xatu.svg" height="42" alt="2025.09 – 2028.06" />
-  <img src="assets/logo-xatu-bar.png" height="42" alt="西安工业大学 Xi'an Technological University" />
+  <img align="right" src="assets/date-xatu.svg" height="48" alt="2025.09 – 2028.06" />
+  <img src="assets/logo-xatu-bar.png" height="48" alt="西安工业大学 Xi'an Technological University" />
 </p>
 
 - **学位专业**：检测技术与自动化装置（工学硕士） &nbsp;|&nbsp; **学业成绩**：GPA `3.4 / 4.00`（专业前 3%） &nbsp;|&nbsp; **指导教师**：宋晓华 副教授（电子信息工程学院）
@@ -62,8 +62,8 @@ Hi! I'm Kuilong Chen, an engineer and researcher working across the full **Hardw
 <br/>
 
 <p>
-  <img align="right" src="assets/date-xjtucc.svg" height="42" alt="2020.09 – 2024.06" />
-  <img src="assets/logo-xjtucc-bar.png" height="42" alt="西安交通大学城市学院 Xi'an Jiaotong University City College" />
+  <img align="right" src="assets/date-xjtucc.svg" height="48" alt="2020.09 – 2024.06" />
+  <img src="assets/logo-xjtucc-bar.png" height="48" alt="西安交通大学城市学院 Xi'an Jiaotong University City College" />
 </p>
 
 - **学位专业**：通信工程（工学学士） &nbsp;|&nbsp; **学业成绩**：GPA `3.41 / 4.00`（专业排名 `2 / 50`）
