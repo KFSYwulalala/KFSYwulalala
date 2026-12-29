@@ -46,35 +46,54 @@ I am an M.S. student in Electronic Science and Technology at **Example Universit
 
 ## 💼 科研与工作经历 · Research & Work Experience
 
-### 1. 硬件与边缘算法研发实习生 · 前沿芯片与智能硬件研究院 *(2026.06 – 2026.12)*
-> 负责高速混合信号采集硬件、FPGA 实时处理加速与嵌入式 Linux 驱动联调。
-
-<details open>
-<summary><b>📦 项目详情：多通道高速混合信号采集与 FPGA 实时边缘处理平台（点击折叠 / 展开）</b></summary>
-<br/>
-
-- **项目背景**：面向高精度工业/传感场景，解决多通道高速采集噪声大与后端实时处理延迟高的问题。
-- **硬件与电路**：独立完成 6 层高速混合信号采集板原理图与 PCB Layout，重点优化低噪声模拟前端（AFE）、差分阻抗匹配与电源完整性（SI/PI），实测有效位数（ENOB）提升 **1.4 bit**。
-- **FPGA 与算法**：在 Xilinx Zynq UltraScale+ 平台基于 Verilog / Vitis HLS 实现多通道实时数字滤波与 INT8 量化推理核，端到端处理延迟降至 **1.8 ms**，系统功耗降低 **41%**。
-- **底层软件**：基于 C/C++ 与 Embedded Linux 编写高速 DMA 驱动及上位机实时波形诊断工具，完成整机 Bring-Up 与稳定性验证。
-
-</details>
-
-<br/>
-
-### 2. 研究生科研助理 · 某某大学智能电路与嵌入式系统实验室 *(2024.09 – 至今)*
-> 围绕低功耗模拟前端电路、嵌入式多传感器同步采集与边缘去噪算法开展科研与工程原型研制。
-
-<details>
-<summary><b>📦 项目详情：面向可穿戴传感的低功耗混合信号前端与片上自适应去噪系统（点击展开）</b></summary>
-<br/>
-
-- **项目背景**：可穿戴生物电传感设备受限于微瓦级功耗预算与复杂运动伪影干扰，传统纯软件滤波难以兼顾实时性与精度。
-- **电路与硬件**：参与设计斩波稳定低噪声仪表放大器与低功耗 SAR ADC 采集链路，完成测试验证板绘制与示波器/频谱仪指标测试。
-- **嵌入式与算法**：基于 STM32H7 + FreeRTOS 构建多传感器同步采集与低功耗调度固件，部署轻量化自适应去噪算法，实现 **18.5 μW/通道** 功耗下 **14.2-bit ENOB** 与 **+24 dB** 伪影抑制。
-- **项目产出**：形成第一作者 IEEE TCAS-I 论文 1 篇、DAC 论文 1 篇，并指导本科生团队获全国电赛奖项。
-
-</details>
+<!-- 说明：有开源仓库的项目可给左侧图片和标题加上 <a href="你的仓库链接"> 跳转；未开源/保密项目不加链接即可 -->
+<table>
+  <!-- 示例 1：带开源仓库跳转（点击左侧框图、标题或下方 [GitHub Repo] 均可直达项目库） -->
+  <tr>
+    <td width="38%" align="center" valign="middle">
+      <a href="https://github.com/KFSYwulalala">
+        <img src="assets/exp-fpga.svg" alt="High-Speed Acquisition & FPGA Platform" width="100%" />
+      </a>
+    </td>
+    <td width="62%" valign="top">
+      <strong><a href="https://github.com/KFSYwulalala">多通道高速混合信号采集与 FPGA 实时边缘处理平台</a></strong><br/>
+      <em>硬件与边缘算法研发实习生 · 前沿芯片与智能硬件研究院 (2026.06 – 2026.12)</em>
+      <ul>
+        <li>负责 6 层高速采集 PCB、Zynq FPGA 实时滤波与量化加速核及 Embedded Linux DMA 驱动联调，ENOB 提升 1.4 bit、延迟降至 1.8 ms、功耗降低 41%。</li>
+      </ul>
+      <a href="https://github.com/KFSYwulalala"><code>[GitHub Repo]</code></a> &nbsp; <a href="https://github.com/KFSYwulalala"><code>[PCB &amp; Verilog]</code></a>
+      <details>
+        <summary><b>🔍 点击展开项目细节</b></summary>
+        <ul>
+          <li><b>硬件与电路</b>：6 层高速混合信号板原理图与 Layout，优化低噪 AFE、差分阻抗匹配与 SI/PI。</li>
+          <li><b>FPGA 与算法</b>：基于 Verilog / Vitis HLS 实现多通道滤波与 INT8 量化推理核。</li>
+          <li><b>底层软件</b>：C/C++ 编写 Linux DMA 驱动及上位机实时波形诊断软件。</li>
+        </ul>
+      </details>
+    </td>
+  </tr>
+  <!-- 示例 2：实验室内部/未开源项目（不挂仓库链接，仅展示框图与详情） -->
+  <tr>
+    <td width="38%" align="center" valign="middle">
+      <img src="assets/exp-wearable.svg" alt="Wearable Mixed-Signal Prototype" width="100%" />
+    </td>
+    <td width="62%" valign="top">
+      <strong>低功耗混合信号传感前端与片上自适应去噪原型系统</strong><br/>
+      <em>研究生科研助理 · 某某大学智能电路与嵌入式系统实验室 (2024.09 – 至今)</em>
+      <ul>
+        <li>开展低功耗模拟前端电路与 STM32H7 + FreeRTOS 多传感器同步采集原型研制，在 18.5 μW/通道功耗下实现 14.2-bit ENOB 与 +24 dB 伪影抑制。</li>
+      </ul>
+      <details>
+        <summary><b>🔍 点击展开项目细节</b></summary>
+        <ul>
+          <li><b>电路与测试</b>：参与斩波稳定低噪声仪表放大器与 SAR ADC 验证板绘制及示波器/频谱仪联调。</li>
+          <li><b>嵌入式固件</b>：STM32H7 + FreeRTOS 同步采样与 BLE/CAN 实时传输，支持低功耗休眠调度。</li>
+          <li><b>项目产出</b>：形成 IEEE TCAS-I 与 DAC 论文，代码暂未公开（实验室内部项目）。</li>
+        </ul>
+      </details>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -83,7 +102,9 @@ I am an M.S. student in Electronic Science and Technology at **Example Universit
 <table>
   <tr>
     <td width="38%" align="center" valign="middle">
-      <img src="assets/pub-tcas.svg" alt="IEEE TCAS-I 2026" width="100%" />
+      <a href="https://github.com/KFSYwulalala">
+        <img src="assets/pub-tcas.svg" alt="IEEE TCAS-I 2026" width="100%" />
+      </a>
     </td>
     <td width="62%" valign="top">
       <strong><a href="https://ieeexplore.ieee.org/">A 14.2-ENOB Low-Power Mixed-Signal Sensor Front-End with On-Chip Adaptive Artifact Cancellation</a></strong><br/>
@@ -92,12 +113,14 @@ I am an M.S. student in Electronic Science and Technology at **Example Universit
       <ul>
         <li>结合低噪声模拟前端电路与片上自适应伪影消除算法，在 18.5 μW/通道功耗下达到 14.2-bit ENOB 与 +24 dB 伪影抑制。</li>
       </ul>
-      <a href="https://ieeexplore.ieee.org/"><code>[Paper]</code></a> &nbsp; <a href="https://github.com/KFSYwulalala"><code>[Code]</code></a>
+      <a href="https://ieeexplore.ieee.org/"><code>[Paper]</code></a> &nbsp; <a href="https://github.com/KFSYwulalala"><code>[GitHub Repo]</code></a>
     </td>
   </tr>
   <tr>
     <td width="38%" align="center" valign="middle">
-      <img src="assets/pub-dac.svg" alt="DAC 2026" width="100%" />
+      <a href="https://github.com/KFSYwulalala">
+        <img src="assets/pub-dac.svg" alt="DAC 2026" width="100%" />
+      </a>
     </td>
     <td width="62%" valign="top">
       <strong><a href="https://arxiv.org/">FlexDSP-Accel: Hardware-Software Co-Design of Reconfigurable Sparse Signal Accelerators on Edge FPGAs</a></strong><br/>
@@ -106,7 +129,7 @@ I am an M.S. student in Electronic Science and Technology at **Example Universit
       <ul>
         <li>面向边缘 FPGA 提出可重构稀疏信号处理与神经网络融合加速器，在 Zynq UltraScale+ 上实现 2.8× 能效提升与亚 2ms 延迟。</li>
       </ul>
-      <a href="https://arxiv.org/"><code>[Paper]</code></a> &nbsp; <a href="https://github.com/KFSYwulalala"><code>[Code]</code></a>
+      <a href="https://arxiv.org/"><code>[Paper]</code></a> &nbsp; <a href="https://github.com/KFSYwulalala"><code>[GitHub Repo]</code></a>
     </td>
   </tr>
   <tr>
@@ -132,26 +155,31 @@ I am an M.S. student in Electronic Science and Technology at **Example Universit
 ### 竞赛作品 · Selected Competition Works
 
 <table>
+  <!-- 示例 1：已开源竞赛工程（点击左侧框图、标题或 [GitHub Repo] 可直达工程仓库） -->
   <tr>
     <td width="38%" align="center" valign="middle">
-      <img src="assets/award-nuedc.svg" alt="NUEDC 2023" width="100%" />
+      <a href="https://github.com/KFSYwulalala">
+        <img src="assets/award-nuedc.svg" alt="NUEDC 2023" width="100%" />
+      </a>
     </td>
     <td width="62%" valign="top">
-      <strong>全国大学生电子设计竞赛（NUEDC 2023）· 全国一等奖</strong><br/>
+      <strong><a href="https://github.com/KFSYwulalala">全国大学生电子设计竞赛（NUEDC 2023）· 全国一等奖</a></strong><br/>
       <em>硬件电路与算法负责人 &nbsp;|&nbsp; Hardware &amp; Algorithm Lead</em>
       <ul>
         <li>设计基于模拟前端 + STM32 + FPGA 的高速信号测量与闭环控制系统，4 天 3 夜完成制板焊接与整机满分联调。</li>
       </ul>
+      <a href="https://github.com/KFSYwulalala"><code>[GitHub Repo]</code></a> &nbsp; <a href="https://github.com/KFSYwulalala"><code>[PCB &amp; Firmware]</code></a>
       <details>
-        <summary><b>🔍 点击查看竞赛作品详情（硬件 / 算法 / 指标）</b></summary>
+        <summary><b>🔍 点击查看竞赛作品详情</b></summary>
         <ul>
           <li><b>硬件电路</b>：4 层高速采集与驱动 PCB，包含低噪放大滤波前端、程控增益与隔离电源模块。</li>
-          <li><b>软件与算法</b>：FPGA 实现高速 ADC 采样与 FFT 频谱提取，STM32 完成 PID 闭环控制与人机交互显示。</li>
+          <li><b>软件与算法</b>：FPGA 实现高速 ADC 采样与 FFT 频谱提取，STM32 完成 PID 闭环控制与交互显示。</li>
           <li><b>测试结果</b>：测量精度误差 &lt; 0.3%，响应时间 &lt; 10 ms，全部基础与发挥指标满分通过。</li>
         </ul>
       </details>
     </td>
   </tr>
+  <!-- 示例 2：无公开仓库的竞赛作品（仅展示框图与详情折叠） -->
   <tr>
     <td width="38%" align="center" valign="middle">
       <img src="assets/award-embedded.svg" alt="Embedded Chip Competition 2024" width="100%" />
@@ -163,11 +191,10 @@ I am an M.S. student in Electronic Science and Technology at **Example Universit
         <li>基于 Zynq 异构片上系统构建边缘实时工业检测平台，打通 FPGA 硬件加速、Linux DMA 驱动与边缘推理全链路。</li>
       </ul>
       <details>
-        <summary><b>🔍 点击查看竞赛作品详情（架构 / 加速 / 成果）</b></summary>
+        <summary><b>🔍 点击查看竞赛作品详情</b></summary>
         <ul>
           <li><b>系统架构</b>：PS 端（ARM Cortex-A）运行 Embedded Linux 负责调度与通信，PL 端（FPGA）部署定制硬件加速核。</li>
           <li><b>核心亮点</b>：使用 Verilog 实现流水线滤波与 INT8 特征提取核，通过 AXI-DMA 零拷贝传输，吞吐较纯 CPU 提升 6.5×。</li>
-          <li><b>开源资料</b>：完整原理图、Verilog 源码与实机演示视频可在后续替换为项目仓库链接。</li>
         </ul>
       </details>
     </td>
