@@ -53,7 +53,7 @@ Hi! I'm Kuilong Chen, an engineer and researcher working across the full **Hardw
 <br/>
 
 <p align="right">
-  <img align="left" src="assets/logo-xatu-bar.png" height="60" alt="西安工业大学 Xi'an Technological University" />
+  <img align="left" src="assets/logo-xatu-bar.png" height="6000" alt="西安工业大学 Xi'an Technological University" />
   <code>2025.09 – 2028.06</code><br clear="left"/>
 </p>
 
